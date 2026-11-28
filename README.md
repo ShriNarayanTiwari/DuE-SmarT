@@ -1,5 +1,7 @@
 # DuE-SmarT — Never Miss a Deadline
 
+**Live website:** [Open DuE-SmarT](https://shrinarayantiwari.github.io/DuE-SmarT/)
+
 **DuE-SmarT** is an interactive assignment and deadline management web application designed to help students organize academic tasks, track submission dates, and manage their workload effectively.
 
 ## Key Features
